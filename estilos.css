@@ -1,0 +1,193 @@
+/* =========================================
+   Estilos generales - EduPlus Academia
+   ========================================= */
+:root {
+    --primario: #4f46e5;
+    --primario-oscuro: #3730a3;
+    --oscuro: #1e1b4b;
+    --gris: #f4f5fb;
+}
+
+body {
+    background: var(--gris);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.contenido-principal { flex: 1; }
+
+/* ---------- Barra superior ---------- */
+.barra-superior {
+    background: linear-gradient(90deg, var(--oscuro), var(--primario));
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+.btn-hamburguesa {
+    color: #fff;
+    font-size: 1.6rem;
+    line-height: 1;
+    padding: 2px 8px;
+    border: none;
+}
+.btn-hamburguesa:hover { background: rgba(255,255,255,.15); color: #fff; }
+
+.btn-perfil {
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 30px;
+    padding: 4px 12px 4px 4px;
+}
+.btn-perfil:hover, .btn-perfil:focus { background: rgba(255,255,255,.15); color: #fff; }
+.avatar {
+    display: inline-flex;
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--primario);
+    font-weight: bold;
+    align-items: center; justify-content: center;
+    margin-right: 4px;
+}
+
+/* ---------- Menú lateral ---------- */
+.menu-lateral { background: var(--oscuro); color: #fff; width: 280px !important; }
+.menu-lateral a {
+    display: block;
+    color: #d6d4f5;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-left: 4px solid transparent;
+}
+.menu-lateral a i { margin-right: 8px; }
+.menu-lateral a:hover, .menu-lateral a.activo {
+    background: rgba(255,255,255,.08);
+    color: #fff;
+    border-left-color: #a5b4fc;
+}
+.titulo-seccion {
+    font-size: .72rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #8b87c9;
+    margin: 18px 22px 6px;
+}
+
+/* ---------- Portada ---------- */
+.portada {
+    background: linear-gradient(120deg, var(--primario), #7c3aed);
+    color: #fff;
+    border-radius: 18px;
+    padding: 50px 35px;
+}
+.portada h1 { font-weight: 800; }
+
+/* ---------- Tarjetas de cursos ---------- */
+.tarjeta-curso {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform .2s, box-shadow .2s;
+}
+.tarjeta-curso:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,.1); }
+.cabecera-curso {
+    height: 120px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    font-size: 3rem;
+}
+.tarjeta-stat {
+    border: none;
+    border-radius: 14px;
+}
+.tarjeta-stat .icono {
+    width: 50px; height: 50px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; color: #fff;
+}
+
+/* ---------- Vista de lección ---------- */
+.lista-lecciones .list-group-item.activa {
+    background: #eef2ff;
+    border-left: 4px solid var(--primario);
+    font-weight: 600;
+}
+.contenido-leccion { white-space: pre-line; line-height: 1.7; }
+.video-contenedor { position: relative; padding-top: 56.25%; border-radius: 12px; overflow: hidden; background: #000; }
+.video-contenedor iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- Examen (estilo Cisco) ---------- */
+.examen-caja { border-radius: 14px; border: none; }
+.pregunta { display: none; }
+.pregunta.visible { display: block; }
+.opcion {
+    display: block;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all .15s;
+}
+.opcion:hover { border-color: #a5b4fc; background: #f8f9ff; }
+.opcion input { margin-right: 10px; }
+.opcion.marcada { border-color: var(--primario); background: #eef2ff; }
+.navegador-preguntas button {
+    width: 38px; height: 38px;
+    margin: 3px;
+    border-radius: 8px;
+}
+.revision-correcta { border-left: 5px solid #16a34a; }
+.revision-incorrecta { border-left: 5px solid #dc2626; }
+
+/* ---------- Certificado ---------- */
+.certificado {
+    background: #fff;
+    border: 12px double #b8860b;
+    padding: 50px 40px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+    font-family: Georgia, "Times New Roman", serif;
+}
+.certificado h1 { color: #b8860b; font-size: 2.6rem; letter-spacing: 3px; }
+.certificado .nombre { font-size: 2.2rem; border-bottom: 2px solid #333; display: inline-block; padding: 0 30px; }
+.firma { border-top: 1px solid #333; width: 220px; margin: 40px auto 0; padding-top: 5px; }
+
+/* ---------- Pie de página ---------- */
+.pie-pagina { background: var(--oscuro); color: #c7c5ea; margin-top: 40px; }
+.pie-pagina a { color: #c7c5ea; text-decoration: none; }
+.pie-pagina a:hover { color: #fff; }
+.pie-pagina h5, .pie-pagina h6 { color: #fff; }
+.redes a {
+    display: inline-flex;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.1);
+    align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    margin-right: 6px;
+    transition: background .2s;
+}
+.redes a:hover { background: var(--primario); }
+
+/* ---------- Login ---------- */
+.caja-login { max-width: 440px; margin: 30px auto; border: none; border-radius: 16px; }
+.nav-pills .nav-link.active { background: var(--primario); }
+
+
+/* ---------- Impresión del certificado ---------- */
+@media print {
+    .barra-superior, .pie-pagina, .no-imprimir, .alert { display: none !important; }
+    body { background: #fff; }
+    .certificado { border-width: 10px; }
+}
+
+@media (max-width: 576px) {
+    .portada { padding: 30px 20px; }
+    .portada h1 { font-size: 1.7rem; }
+    .certificado { padding: 25px 15px; }
+    .certificado h1 { font-size: 1.6rem; }
+    .certificado .nombre { font-size: 1.5rem; }
+}
